@@ -1,0 +1,18 @@
+export enum STRIPE_ERROR {
+  GET_CONNECTED_ACCOUNT = 'An error occurred when calling the Stripe API to fetch an account',
+  CONNECTED = 'An error occurred when calling the Stripe API to create an account',
+  SESSION = 'An error occurred when calling the Stripe API to create an account session',
+  DASHBOARD_SESSION = 'An error occurred when calling the Stripe API to create an dashboard session',
+  PAYMENT_INTENT = 'An error occurred when calling the Stripe API to create a payment intent',
+  UPDATE_CONNECTED_ACCOUNT = 'An error occurred when calling the Stripe API to update an account',
+  INVALID_ACCOUNT_ID = 'Invalid account id',
+  ACCOUNT_LINK = 'An error occurred when calling the Stripe API to create an account link',
+  CUSTOMER = 'Unable to fetch or create customer  from Stripe',
+  INVOICE = 'Something went wrong while generating invoice',
+  INVALID_CUSTOMER = 'customer with this email does not exist',
+  PAYMENT_METHOD = 'An error occurred when calling the Stripe API to store a payment method',
+  MAX_AMOUNT = 'Amount exceeds the maximum limit',
+  MIN_AMOUNT = 'Amount is less than the minimum limit',
+  INVALID_AMOUNT = 'Invalid amount',
+  FETCH_PAYMENT_METHODS = 'An error occurred when calling the Stripe API to fetch payment methods',
+}

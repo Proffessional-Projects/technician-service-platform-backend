@@ -1,0 +1,8 @@
+export enum Booking_Action {
+  ACCEPT = 'ACCEPT',
+  EN_ROUTE = 'EN_ROUTE',
+  IN_PROGRESS = 'IN_PROGRESS',
+  COMPLETED = 'COMPLETED',
+  REJECT = 'REJECT',
+  CANCEL = 'CANCEL',
+}

@@ -1,0 +1,46 @@
+{
+  "git.autofetch": false,
+  "terminal.integrated.tabs.enabled": true,
+  "[html][css][javascript][typescript][javascriptreact][typescriptreact][json][jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "javascript.preferences.quoteStyle": "single",
+  "typescript.preferences.quoteStyle": "single",
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.guides.bracketPairs": "active",
+  "git.mergeEditor": false,
+  "files.eol": "\n",
+  "editor.formatOnSave": true,
+  "[dotenv]": {
+    "editor.formatOnSave": false
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.fixAll.eslint": "explicit"
+  },
+  "cSpell.language": "en,en-US,en-GB",
+  "cSpell.enableFiletypes": ["dockerfile", "firerules", "ini", "sql"],
+  "cSpell.customDictionaries": {
+    "custom-dictionary-user": {
+      "name": "custom-dictionary-user",
+      "path": "~/.cspell/custom-dictionary-user.txt",
+      "addWords": true,
+      "scope": "user"
+    }
+  },
+  "cSpell.words": [
+    "commitlint",
+    "endregion",
+    "getedpills",
+    "jsonparse",
+    "Kolachi",
+    "Linka",
+    "Nextjs",
+    "roboto",
+    "svgs"
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}

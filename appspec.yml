@@ -1,0 +1,13 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /home/ubuntu/ed-backend
+    overwrite: true
+file_exists_behavior: OVERWRITE
+hooks:
+  ApplicationStart:
+    - location: cleanup.sh
+    - location: deploy.sh
+      timeout: 300
+      runas: ubuntu

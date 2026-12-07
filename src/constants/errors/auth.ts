@@ -1,0 +1,27 @@
+export enum AUTH_ERRORS {
+  INVALID_USER = 'Invalid email address or password',
+  USER_NOT_FOUND = 'Unable to find the user.',
+  DUPLICATE_EMAIL = 'User with same email already exist.',
+  ACCOUNT_CREATION = 'An error occurred while creating new user.',
+  ACCOUNT_LOGIN = 'An error occurred while logging the account.',
+  UNAUTHORIZED = 'You are not authorized to access this operation.',
+  SIGNUP_REQUIRED = 'Please signup first to continue.',
+  AN_ERROR_OCCURRED = 'An error occurred while processing your request.',
+  FORGOT_PASSWORD = 'An error occurred while resetting user password.',
+  INVALID_TOKEN = 'Your token is not valid.',
+  TOKEN_EXPIRE = 'Your access token has expired.',
+  REFRESH_EXPIRE = 'Your session has expired. Please log in again to continue.',
+  NOT_VERIFIED = 'User not verified.',
+  SIGNUP_ROLE_CONFLICT = 'Role must be either CUSTOMER or TECHNICIAN.',
+  STRONG_PASSWORD = 'Password length must be at least 8 characters long and it must contain at-least 1 lowercase, uppercase, number and symbol',
+  OTP_RESEND = 'An error occurred while resending the OTP.',
+  ALREADY_VERIFIED = 'User is already verified.',
+  DUPLICATE_PHONE = 'User with same phone number already exist',
+  INVALID_PROVIDER = 'Invalid Provider',
+  VERIFICATION_IN_PROCESS = 'Verification in process',
+  ACCOUNT_DELETE_ACTIVE_BOOKINGS = 'Cannot delete account with active bookings',
+  ACCOUNT_DELETE_ACTIVE_JOBS = 'Cannot delete account with active jobs',
+  ACCOUNT_ALREADY_DELETED = 'User account is already deleted',
+}
+
+export const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/;
